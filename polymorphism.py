@@ -15,7 +15,4 @@ p1=number(3,5)
 p1.show()
 
 p2=number(2,7)
-p2.show()
-
-p3 = p1.add(p2)
 p3.show()
